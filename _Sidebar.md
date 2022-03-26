@@ -4,4 +4,4 @@
 * [[ Home ]]
 * [[ Updates ]]
 * [[ Packages ]]
-* [ Packages ](#CORS)
+* [[ Packages ]](#CORS)
